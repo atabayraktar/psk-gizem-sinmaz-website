@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gizemsinmaz.com/sitemap.xml
+Sitemap: https://pskgizemsinmaz.com/sitemap.xml

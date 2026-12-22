@@ -2,7 +2,7 @@
 
 Website for Gizem Sınmaz, a clinical psychologist in Çanakkale, Turkey, offering in-person and online therapy.
 
-**Live:** https://gizemsinmaz.com
+**Live:** https://pskgizemsinmaz.com
 
 ## What's in it
 

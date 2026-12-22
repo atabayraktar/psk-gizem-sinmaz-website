@@ -1,3 +1,4 @@
+import MadeByAta from './MadeByAta'
 import styles from '../styles/components/Footer.module.scss'
 
 export default function Footer() {
@@ -9,6 +10,7 @@ export default function Footer() {
           {/* Left: brand name */}
           <div className={styles.brand}>
             <a href="#anasayfa" className={styles.brandName}>Gizem Sınmaz</a>
+            <MadeByAta />
           </div>
 
           {/* Right: contact + socials */}

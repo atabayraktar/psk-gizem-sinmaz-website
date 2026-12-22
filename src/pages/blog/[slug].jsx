@@ -8,7 +8,7 @@ import FloatingActions from '../../components/FloatingActions'
 import posts from '../../data/blogs.json'
 import styles from '../../styles/pages/blog-detail.module.scss'
 
-const SITE_URL = 'https://gizemsinmaz.com'
+const SITE_URL = 'https://pskgizemsinmaz.com'
 
 export async function getStaticPaths() {
   return {

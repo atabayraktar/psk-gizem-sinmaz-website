@@ -10,7 +10,7 @@ import FAQ from '../components/FAQ'
 import Contact from '../components/Contact'
 import Footer from '../components/Footer'
 
-const SITE_URL = 'https://gizemsinmaz.com'
+const SITE_URL = 'https://pskgizemsinmaz.com'
 const FULL_NAME = 'Psikolog Gizem Sınmaz'
 const OG_IMAGE = `${SITE_URL}/images/og-preview.png`
 const TITLE = `${FULL_NAME} | Klinik Psikolog & Terapist – Çanakkale & Online`

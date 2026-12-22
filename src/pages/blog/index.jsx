@@ -7,7 +7,7 @@ import FloatingActions from '../../components/FloatingActions'
 import posts from '../../data/blogs.json'
 import styles from '../../styles/pages/blog.module.scss'
 
-const SITE_URL = 'https://gizemsinmaz.com'
+const SITE_URL = 'https://pskgizemsinmaz.com'
 const BLOG_TITLE = 'Blog – Psikoloji ve Terapi Yazıları | Psikolog Gizem Sınmaz'
 const BLOG_DESC = 'Çanakkale klinik psikolog Gizem Sınmaz\'ın kaygı, depresyon, terapi süreci, online seans ve kişisel gelişim hakkında bilgilendirici yazıları.'
 
